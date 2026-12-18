@@ -58,7 +58,7 @@ function richText(arr) {
   </div>
 
   {article.thumbnail && (
-    <div class="article-hero"><img src={article.thumbnail} alt={article.title} /></div>
+    <div class="article-hero"><img src={`/notion/${article.id}.jpg`} alt={article.title} /></div>
   )}
 
   <main>

@@ -715,7 +715,7 @@ const defaultThumb = "images/kv.jpg";
       {columns.map((post) => (
         <a class="column-card" href={`/columns/${post.id}`}>
           <div class="thumb">
-            <img src={post.thumbnail || defaultThumb} alt={post.title} loading="lazy" />
+            <img src={post.thumbnail ? `/notion/${post.id}.jpg` : defaultThumb} alt={post.title} loading="lazy" />
           </div>
           <div class="body">
             <time>{formatDate(post.date)}</time>
